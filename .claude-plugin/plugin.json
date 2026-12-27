@@ -1,0 +1,21 @@
+{
+  "name": "statecraft",
+  "version": "1.0.0",
+  "description": "Statecraft – a policy and geopolitics analysis desk for research analysts, international relations professionals and geopolitical enthusiasts anywhere in the world. Explains issues, maps players, weighs options, builds scenarios, writes policy memos, challenges arguments and runs crisis simulations.",
+  "author": {
+    "name": "Rohan Ambike"
+  },
+  "keywords": [
+    "public policy",
+    "geopolitics",
+    "strategic affairs",
+    "policy memo",
+    "scenarios",
+    "simulation",
+    "international relations",
+    "global"
+  ],
+  "license": "MIT",
+  "repository": "https://github.com/ambikerohan05-bot/statecraft",
+  "homepage": "https://github.com/ambikerohan05-bot/statecraft"
+}

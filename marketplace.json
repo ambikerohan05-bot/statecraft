@@ -1,0 +1,14 @@
+{
+  "name": "statecraft",
+  "owner": {
+    "name": "Rohan Ambike"
+  },
+  "description": "Statecraft, a policy and geopolitics analysis plugin",
+  "plugins": [
+    {
+      "name": "statecraft",
+      "source": "./",
+      "description": "Statecraft – a policy and geopolitics analysis desk for research analysts, international relations professionals and geopolitical enthusiasts anywhere in the world. Explains issues, maps players, weighs options, builds scenarios, writes policy memos, challenges arguments and runs crisis simulations."
+    }
+  ]
+}

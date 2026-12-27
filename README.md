@@ -1,0 +1,47 @@
+# Statecraft
+
+A policy and geopolitics analysis desk for research analysts, international relations professionals and geopolitical enthusiasts anywhere in the world. Understand. Decide. Defend.
+
+## What it does
+
+| Skill | Use it to | Try saying |
+|---|---|---|
+| Explain an issue | Get the background, key actors, significance and disputes at three levels | "Statecraft, explain the Nile dam dispute at beginner level" |
+| Map the players | See interests, leverage, limits and red lines | "Map the players in the Red Sea shipping crisis" |
+| Weigh the options | Compare choices on cost, feasibility, risk, and who gains or loses | "What are Japan's options if Hormuz closes?" |
+| Build scenarios | Get best, worst and most likely cases, with signs to watch | "Build 12-month scenarios for Taiwan" |
+| Write a policy memo | Produce a one- or two-page brief for a named decision-maker | "Turn this into a one-page memo for the trade minister" |
+| Challenge my argument | Find weak assumptions and hear the strongest opposing case | "Red team this op-ed" |
+| Run a simulation | Play a short crisis exercise, then get a debrief | "Run a three-round crisis; I'll be the foreign minister" |
+
+The skills build on one another. A full run goes: explain, map, options, scenarios, memo, challenge.
+
+## Install
+
+In Claude Code:
+
+```
+/plugin install statecraft --marketplace ambikerohan05-bot/statecraft
+```
+
+## How it works
+
+- Global by default, with no home country assumed. Name any country, region or organisation to see the issue from there: "from Brazil's point of view", "for ASEAN", "for the African Union".
+- English only.
+- Facts, claims, assessments and opinions are kept apart.
+- Likelihood and confidence are stated separately.
+- Rival positions are presented fairly and tested by the same standard.
+
+## Good to know
+
+- Web search should be switched on, because the skills check current facts.
+- Its judgements support an analyst's thinking and do not replace it. Check key facts before publishing.
+- It stays at the level of policy and strategy, and gives no operational military help.
+
+## Privacy
+
+Statecraft contains written instructions only. It has no connectors, runs no code of its own and sends nothing to its author. Your conversations are handled by Claude under your own account's settings.
+
+## Licence
+
+MIT. See [LICENSE](LICENSE).

@@ -16,14 +16,6 @@ A policy and geopolitics analysis desk for research analysts, international rela
 
 The skills build on one another. A full run goes: explain, map, options, scenarios, memo, challenge.
 
-## Install
-
-In Claude Code:
-
-```
-/plugin install statecraft --marketplace ambikerohan05-bot/statecraft
-```
-
 ## How it works
 
 - Global by default, with no home country assumed. Name any country, region or organisation to see the issue from there: "from Brazil's point of view", "for ASEAN", "for the African Union".
@@ -40,7 +32,7 @@ In Claude Code:
 
 ## Privacy
 
-Statecraft contains written instructions only. It has no connectors, runs no code of its own and sends nothing to its author. Your conversations are handled by Claude under your own account's settings.
+Statecraft contains written instructions only. It has no connectors, runs no code of its own and sends nothing to its author. Your conversations are handled by Claude under your own account.
 
 ## Licence
 

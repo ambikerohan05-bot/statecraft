@@ -23,6 +23,9 @@ The skills build on one another. A full run goes: explain, map, options, scenari
 - Facts, claims, assessments and opinions are kept apart.
 - Likelihood and confidence are stated separately.
 - Rival positions are presented fairly and tested by the same standard.
+- Explainers label each dispute as fact, law, interests or values, and show how strong the evidence is for each side.
+- Explainers carry an "as of" date, and list what is still unconfirmed when a story is moving fast.
+- No topic in mind? Ask Statecraft to explain an issue and it will suggest two or three current disputes.
 
 ## Good to know
 

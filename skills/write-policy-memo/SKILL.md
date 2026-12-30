@@ -24,7 +24,7 @@ Use any analysis already in the conversation. Research only the gaps.
 3. **Why now:** the trigger and the cost of delay.
 4. **Key facts:** only those that bear on the decision.
 5. **Options considered:** two or three, each with its strongest argument and main drawback. A small table works well.
-6. **Risks and how to manage them:** including the best objection to the recommendation.
+6. **Risks and how to manage them:** including the best objection to the recommendation. Give the likelihood of each main risk with the standard term and range.
 7. **Next steps:** action, responsible office, deadline.
 8. **Sources:** short references. In a one-page memo, put them outside the main page if necessary and tell the user.
 

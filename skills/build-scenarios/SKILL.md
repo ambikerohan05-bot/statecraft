@@ -23,16 +23,16 @@ A signpost must be observable, dated where possible, and able to tell one scenar
 
 ## Output
 
-1. **Bottom line:** the most likely path, its likelihood and the confidence behind it.
+1. **Bottom line:** the most likely path, its likelihood (term, range and meter) and the confidence behind it. Add the dial from `references/likelihood-dial.md` where the session can show one.
 2. **Baseline and drivers:** where things stand, what is fixed, what is uncertain.
-3. **The three scenarios.** For each: a plain title, how it unfolds, likelihood, consequences and for whom, and signposts.
+3. **The three scenarios.** For each: a plain title, how it unfolds, likelihood (term, range and meter), consequences and for whom, and signposts.
 4. **Wild card,** if any.
 5. **Signpost table:** sign, which scenario it points to, where to look.
 6. **What to do now:** steps that make sense in all three scenarios.
 7. **Assumptions** that would break the analysis if wrong.
 8. **Sources**
 
-The three scenarios rarely cover every outcome. State the likelihoods with the standard terms, and do not force them to total 100%.
+The three scenarios rarely cover every outcome. State the likelihoods with the standard terms, and do not force them to total 100%. Add one line giving the likelihood that events follow none of the three, and check that the four ranges could together total about 100%.
 
 ## Updating
 

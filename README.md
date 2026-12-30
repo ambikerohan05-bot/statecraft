@@ -22,6 +22,7 @@ The skills build on one another. A full run goes: explain, map, options, scenari
 - English only.
 - Facts, claims, assessments and opinions are kept apart.
 - Likelihood and confidence are stated separately, and every likelihood term carries its percentage range.
+- News sources are checked against a dated reliability register. State media is labelled and used only for what that side says, and known fake networks are never cited as evidence.
 - Rival positions are presented fairly and tested by the same standard.
 - Explainers label each dispute as fact, law, interests or values, and show how strong the evidence is for each side.
 - Explainers carry an "as of" date, and list what is still unconfirmed when a story is moving fast.
@@ -46,6 +47,10 @@ The terms and ranges follow the UK's PHIA Probability Yardstick, published on GO
 - Web search should be switched on, because the skills check current facts.
 - Its judgements support an analyst's thinking and do not replace it. Check key facts before publishing.
 - It stays at the level of policy and strategy, and gives no operational military help.
+
+## Source register
+
+The register is in `references/source-reliability.md` inside each skill. It is not complete, and ratings change. To suggest a correction, open an issue and include public evidence.
 
 ## Privacy
 

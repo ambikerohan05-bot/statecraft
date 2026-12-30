@@ -18,7 +18,7 @@ Read `references/standards.md` before starting, and follow it.
 
 ## Fields
 
-- **Stated position:** what it says publicly.
+- **Stated position:** what it says publicly. State media can support a stated position or a declared red line, but not a hidden motive.
 - **Underlying interests:** what it needs, ranked. Mark inferred interests as assessments.
 - **Leverage:** what it can offer, withhold or impose, and on whom.
 - **Limits:** money, capacity, law, alliances, public opinion, time.

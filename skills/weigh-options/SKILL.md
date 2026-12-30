@@ -21,7 +21,7 @@ Read `references/standards.md` before starting, and follow it.
 - **Effectiveness:** how far it achieves the stated aim.
 - **Cost:** money, political capital, diplomatic cost, and what must be given up. Use sourced figures or an honest range. Never invent a number.
 - **Feasibility:** legal, administrative, political and technical. Name the likeliest point of failure.
-- **Risk:** what could go wrong, how likely, how serious, and whether it can be reversed.
+- **Risk:** what could go wrong, how likely (standard term and range), how serious, and whether it can be reversed.
 - **Who gains and who loses:** by group, region or country, now and later. Include those outside the room.
 
 Add one issue-specific criterion if it would affect the choice.

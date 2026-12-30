@@ -59,3 +59,23 @@ Statecraft contains written instructions only. It has no connectors, runs no cod
 ## Licence
 
 MIT. See [LICENSE](LICENSE).
+
+
+## Intelligence capabilities (v1.3.0)
+
+Statecraft now includes three additional workflows alongside its original seven skills:
+
+| New skill | Purpose | Example |
+|---|---|---|
+| Monitor developments | On-demand news and indicator tracking, baseline comparisons, early-warning signposts and proposed alert rules | "Monitor developments around the Red Sea over the last week" |
+| Country intelligence | Structured country profiles and evidence-led refreshes | "Prepare a country intelligence profile of Indonesia" |
+| Intelligence dashboard | Dated dashboard snapshots of indicators, risks, actors, events and scenarios | "Build an intelligence dashboard for the Indo-Pacific" |
+
+### Four integrated enhancements
+
+1. **Live intelligence monitoring:** Statecraft can check recent developments on demand, compare them with a baseline and propose alert thresholds. It does not itself run a background monitoring service or send automatic notifications. Persistent monitoring requires a separately configured and tested host automation or external service.
+2. **Country intelligence profiles:** Profiles cover political institutions, economy, security at policy level, foreign policy, energy and food, technology, demographics, domestic fault lines, national interests and vulnerabilities. Each is a dated snapshot, not a continuously maintained database.
+3. **Visual intelligence dashboard:** Generate a dated dashboard snapshot with key indicators, risk assessments, actor positions, event timelines, scenario outlook and data-quality notes. It is not a persistent live display unless separately hosted and connected.
+4. **External data sources and integrations:** The source guide prioritises UN, World Bank, IMF, WTO, IEA/EIA, UN Comtrade, ReliefWeb, UNHCR, ACLED, UCDP, official sanctions lists, election bodies and reputable news sources. Public API references do not imply credentials or an active integration. Connectors must be available, authorised, configured and tested.
+
+All monitoring and dashboard outputs state their data cutoff. Statistics carry a source and reference period. Facts, claims and assessments remain distinct.

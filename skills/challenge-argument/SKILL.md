@@ -14,7 +14,7 @@ The aim is a stronger argument, not a defeated author. Be direct about the reaso
 
 1. Restate the argument in its strongest form: conclusion, main reasons, evidence. If the text is ambiguous, state the reading used.
 2. List the assumptions, including unstated ones. For each, ask how much of the argument rests on it and how well supported it is. Heavy reliance with weak support marks the weak points.
-3. Check the key facts, dates, figures and quotations. Check the draft's own sources against `references/source-reliability.md`, and point out any that are blocked, or labelled but used as neutral evidence.
+3. Check the key facts, dates, figures and quotations. Check the draft's own sources against the `source-reliability` file in the `references` folder, and point out any that are blocked, or labelled but used as neutral evidence.
 4. Test the reasoning for:
    - correlation presented as cause
    - one precedent stretched too far

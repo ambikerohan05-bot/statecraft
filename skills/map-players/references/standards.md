@@ -14,7 +14,7 @@ These standards apply to every Statecraft skill.
 
 ### Source reliability
 
-Check news sources against `source-reliability.md`, in the same folder as this file.
+Check news sources against the `source-reliability` file, in the same folder as this one.
 
 - **Block:** never cite as evidence. Mention only when the network itself is the subject.
 - **Label:** cite only for what that government or side says, and name the link in the text, for example "Xinhua, Chinese state media".

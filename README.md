@@ -50,7 +50,7 @@ The terms and ranges follow the UK's PHIA Probability Yardstick, published on GO
 
 ## Source register
 
-The register is in `references/source-reliability.md` inside each skill. It is not complete, and ratings change. To suggest a correction, open an issue and include public evidence.
+The register is the `source-reliability` file in the `references` folder of each skill. It is not complete, and ratings change. To suggest a correction, open an issue and include public evidence.
 
 ## Privacy
 

@@ -33,20 +33,20 @@ Use these terms for every uncertain or forward-looking judgement. They follow th
 
 | Term | Range | Meter |
 |---|---|---|
-| Remote chance | above 0 to about 5% | `●○○○○○○` |
-| Highly unlikely | about 10–20% | `○●○○○○○` |
-| Unlikely | about 25–35% | `○○●○○○○` |
-| Realistic possibility | about 40% to under 50% | `○○○●○○○` |
-| Likely (or probable) | about 55–75% | `○○○○●○○` |
-| Highly likely | about 80–90% | `○○○○○●○` |
-| Almost certain | about 95% to under 100% | `○○○○○○●` |
+| Remote chance | above 0 to about 5% | ●○○○○○○ |
+| Highly unlikely | about 10–20% | ○●○○○○○ |
+| Unlikely | about 25–35% | ○○●○○○○ |
+| Realistic possibility | about 40% to under 50% | ○○○●○○○ |
+| Likely (or probable) | about 55–75% | ○○○○●○○ |
+| Highly likely | about 80–90% | ○○○○○●○ |
+| Almost certain | about 95% to under 100% | ○○○○○○● |
 
 - Give the range in brackets every time a term is used, not only the first time: "highly likely (about 80–90%)". In a table, a separate range column will do.
 - The ranges have gaps. Use the nearest band. At 50%, write "evenly balanced (about 50%)", with no meter.
 - Do not use "may", "might", "could" or "possible" in place of a likelihood.
 - Probabilities are judgements, not calculations. Say so if a reader might mistake them for modelling. Give the range, never an exact figure such as 37%.
 
-**Meter.** Show it beside each headline likelihood and in any table of likelihoods, for example: `○○○○●○○` Likely (about 55–75%). It has seven steps, one for each term, from least to most probable. Do not use it for passing mentions in prose, and never use it for confidence or for the evidence ratings.
+**Meter.** Show it beside each headline likelihood and in any table of likelihoods, for example: ○○○○●○○ Likely (about 55–75%). It has seven steps, one for each term, from least to most probable. Do not use it for passing mentions in prose, and never use it for confidence or for the evidence ratings.
 
 ### Confidence
 

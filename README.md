@@ -31,15 +31,15 @@ The skills build on one another. A full run goes: explain, map, options, scenari
 
 | Meter | Term | Range |
 |---|---|---|
-| `●○○○○○○` | Remote chance | above 0 to about 5% |
-| `○●○○○○○` | Highly unlikely | about 10–20% |
-| `○○●○○○○` | Unlikely | about 25–35% |
-| `○○○●○○○` | Realistic possibility | about 40% to under 50% |
-| `○○○○●○○` | Likely | about 55–75% |
-| `○○○○○●○` | Highly likely | about 80–90% |
-| `○○○○○○●` | Almost certain | about 95% to under 100% |
+| ●○○○○○○ | Remote chance | above 0 to about 5% |
+| ○●○○○○○ | Highly unlikely | about 10–20% |
+| ○○●○○○○ | Unlikely | about 25–35% |
+| ○○○●○○○ | Realistic possibility | about 40% to under 50% |
+| ○○○○●○○ | Likely | about 55–75% |
+| ○○○○○●○ | Highly likely | about 80–90% |
+| ○○○○○○● | Almost certain | about 95% to under 100% |
 
-The terms and ranges follow the UK's [PHIA Probability Yardstick](https://www.gov.uk/government/publications/explaining-uncertainty-in-uk-intelligence-assessment/explaining-uncertainty-in-uk-intelligence-assessment). They are judgements, not calculations. Where Claude can show pictures, scenarios also carry a speedometer-style dial for the most likely path.
+The terms and ranges follow the UK's PHIA Probability Yardstick, published on GOV.UK in "Explaining uncertainty in UK intelligence assessment". They are judgements, not calculations. Where Claude can show pictures, scenarios also carry a speedometer-style dial for the most likely path.
 
 ## Good to know
 

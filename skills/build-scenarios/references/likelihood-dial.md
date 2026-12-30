@@ -5,46 +5,34 @@ A speedometer-style picture of one judgement. The dial runs from 0% to 100%. The
 ## When to draw it
 
 - Draw one dial, for the most likely path in the bottom line. Use the text meter for everything else.
-- Draw it only where the session can show an SVG, such as an inline visual or a web page. Otherwise use the text meter alone, and do not mention that the dial is missing. Never paste SVG code into the reply.
+- Draw it only where the session can show a picture, such as an inline visual or a web page. Otherwise use the text meter alone, and do not mention that the dial is missing. Never paste drawing code into the reply.
 - Always write the term, range and confidence in the text as well. The dial never replaces them.
+
+## What it shows
+
+Take the values from one row. All positions are percentages along the dial.
+
+| Term | Range to print | Band starts | Band ends | Needle |
+|---|---|---|---|---|
+| Remote chance | above 0 to about 5% | 0 | 5 | 2.5 |
+| Highly unlikely | about 10–20% | 10 | 20 | 15 |
+| Unlikely | about 25–35% | 25 | 35 | 30 |
+| Realistic possibility | about 40% to under 50% | 40 | 50 | 45 |
+| Likely | about 55–75% | 55 | 75 | 65 |
+| Highly likely | about 80–90% | 80 | 90 | 85 |
+| Almost certain | about 95% to under 100% | 95 | 100 | 97.5 |
+| Evenly balanced | about 50% | no band | no band | 50 |
 
 ## How to draw it
 
-Copy the template. Replace TERM, RANGE, ARC and NEEDLE with the values from one row, and LEVEL with High, Moderate or Low. Change nothing else. Keep the single colour: red and green would suggest that an outcome is bad or good, and the dial shows only how probable it is.
-
-| TERM | RANGE | ARC | NEEDLE |
-|---|---|---|---|
-| Remote chance | above 0 to about 5% | `M40.0 150.0 A120 120 0 0 1 41.5 131.2` | `64.3 142.5` |
-| Highly unlikely | about 10–20% | `M45.9 112.9 A120 120 0 0 1 62.9 79.5` | `74.5 106.4` |
-| Unlikely | about 25–35% | `M75.1 65.1 A120 120 0 0 1 105.5 43.1` | `103.6 72.3` |
-| Realistic possibility | about 40% to under 50% | `M122.9 35.9 A120 120 0 0 1 160.0 30.0` | `145.0 55.2` |
-| Likely | about 55–75% | `M178.8 31.5 A120 120 0 0 1 244.9 65.1` | `203.6 64.5` |
-| Highly likely | about 80–90% | `M257.1 79.5 A120 120 0 0 1 274.1 112.9` | `245.5 106.4` |
-| Almost certain | about 95% to under 100% | `M278.5 131.2 A120 120 0 0 1 280.0 150.0` | `255.7 142.5` |
-| Evenly balanced | about 50% | leave out the ARC path | `160.0 54.0` |
-
-```svg
-<svg viewBox="0 0 320 222" width="100%" style="max-width:360px" xmlns="http://www.w3.org/2000/svg" role="img" font-family="sans-serif" fill="currentColor" text-anchor="middle">
-  <title>TERM, RANGE. Confidence: LEVEL.</title>
-  <g fill="none" stroke="currentColor" stroke-opacity="0.18" stroke-width="26">
-    <path d="M40.0 150.0 A120 120 0 0 1 41.5 131.2"/>
-    <path d="M45.9 112.9 A120 120 0 0 1 62.9 79.5"/>
-    <path d="M75.1 65.1 A120 120 0 0 1 105.5 43.1"/>
-    <path d="M122.9 35.9 A120 120 0 0 1 160.0 30.0"/>
-    <path d="M178.8 31.5 A120 120 0 0 1 244.9 65.1"/>
-    <path d="M257.1 79.5 A120 120 0 0 1 274.1 112.9"/>
-    <path d="M278.5 131.2 A120 120 0 0 1 280.0 150.0"/>
-  </g>
-  <path d="ARC" fill="none" stroke="#378ADD" stroke-width="26"/>
-  <path d="M160 150 LNEEDLE" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
-  <circle cx="160" cy="150" r="6"/>
-  <text x="40" y="168" font-size="12">0%</text>
-  <text x="160" y="12" font-size="12">50%</text>
-  <text x="280" y="168" font-size="12">100%</text>
-  <text x="160" y="186" font-size="17" font-weight="500">TERM</text>
-  <text x="160" y="204" font-size="13">RANGE</text>
-  <text x="160" y="220" font-size="12">Confidence: LEVEL</text>
-</svg>
-```
+- **Shape:** the upper half of a circle, on a canvas 320 wide and 222 high. The centre is 160 across and 150 down, and the radius is 120.
+- **Positions:** 0% is at the far left, 50% at the top and 100% at the far right. Each 1% is 1.8 degrees of the half circle, moving clockwise from the left.
+- **Track:** draw all seven bands from the table as thick, faint grey arcs, 26 wide, with the gaps between them left empty.
+- **Judgement:** draw the chosen band again on top, in one solid blue. For "evenly balanced", leave this out.
+- **Needle:** a thin line from the centre to the needle position, 96 long, with a small filled circle at the centre.
+- **Scale labels:** 0% below the left end, 50% above the top, 100% below the right end, in small type.
+- **Words:** centred under the dial on three lines, 186, 204 and 220 down: the term in larger type, then the range, then "Confidence: High", "Confidence: Moderate" or "Confidence: Low".
+- **Colour:** text and needle follow the page's text colour, so the dial reads on light and dark backgrounds. Keep the single blue: red and green would suggest that an outcome is bad or good, and the dial shows only how probable it is.
+- **Description:** give the picture a text alternative with the term, range and confidence.
 
 Under the dial, write: "The needle marks the middle of the range. It is a judgement, not a measurement."

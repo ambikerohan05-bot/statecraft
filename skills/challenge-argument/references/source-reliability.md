@@ -14,7 +14,7 @@ This register says how to use an outlet. It does not say that everything the out
 
 ## Register
 
-SMM is State Media Monitor (statemediamonitor.com), 2026 cycle unless stated. RSF is Reporters Without Borders.
+SMM is State Media Monitor, a project of the Media and Journalism Research Center, 2026 cycle unless stated. RSF is Reporters Without Borders.
 
 | Country | Name | Tier | Basis |
 |---|---|---|---|
@@ -39,7 +39,7 @@ SMM is State Media Monitor (statemediamonitor.com), 2026 cycle unless stated. RS
 | Russia | TASS | Label | SMM: state-controlled |
 | Russia | Voice of Europe, Euromore | Block | EU sanctions, 2024 and 2026 |
 | Russia | Pravda network / Portal Kombat | Block | VIGINUM, 2024; DFRLab, 2025 and 2026. Not the newspaper Pravda or Ukrainska Pravda |
-| Russia | Doppelganger, CopyCop | Block | NewsGuard. Clone or imitate real news sites, so check the web address |
+| Russia | Doppelganger, CopyCop | Block | NewsGuard. Clone or imitate real news sites, so check that the site is genuine |
 | Saudi Arabia | MBC, SRMG titles | Label | SMM: captured |
 | Syria | SANA | Label | SMM: state-controlled |
 | Türkiye | TRT (including TRT World), Anadolu Agency | Label | SMM: state-controlled |
@@ -53,7 +53,7 @@ Before relying on an unfamiliar outlet, check:
 
 1. Who owns and funds it?
 2. Does it name its editors and give a real address?
-3. Does its web address match the outlet it claims to be?
+3. Is the site really run by the outlet it claims to be?
 4. Does the story appear elsewhere, or only as a copy of the same text?
 
 If these cannot be answered, treat the outlet as Label at most and say that its ownership is unclear.

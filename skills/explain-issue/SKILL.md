@@ -68,7 +68,7 @@ Rate the evidence for the position, not the importance or merit of the side:
 
 Apply the scale according to type:
 
-- **Fact:** rate the support for the claim itself.
+- **Fact:** rate the support for the claim itself. A claim backed only by one side's labelled outlets is Thin at best.
 - **Law:** rate the support in treaty text, rulings and recognised legal opinion. Say whether a competent court or body has ruled. If none has, call the point unsettled as well.
 - **Interests:** rate the evidence that the side really holds the interest, such as its spending, votes or past conduct. Do not rate whether the interest is legitimate.
 - **Values:** write "Not settled by evidence" and name the principle at stake. Never give a rating.

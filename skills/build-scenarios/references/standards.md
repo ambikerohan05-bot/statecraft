@@ -23,7 +23,17 @@ Check news sources against the `source-reliability` file, in the same folder as 
 - If an outlet is not listed, check who owns and funds it. Do not assume that it is safe.
 - If only labelled sources support a claim about events, call it unverified and name who makes it.
 - Apply the same test to every country.
+### Source check
 
+Before sending, check the three to five facts that the answer depends on most, such as dates, figures, quotations and who did what.
+
+- For each one, look for an official source and an independent one, such as a major news agency or an established newspaper. Include good regional and local reporting. Several outlets carrying the same agency story count as one source.
+- Never rest a key fact on a blog, an exam-preparation site or a site whose owner is unknown. Use it to find a better source, or mark the fact as unconfirmed.
+- If a stronger source cannot be opened, for example because of a paywall, say so. Never cite a source that was not opened.
+- Check every cited outlet against the register once more, and name any state or party link in the text.
+- Mark any table or ranking that rests on judgement as "our assessment", and name the facts behind it.
+- Beside the sources, add a **Source check** of up to three short lines: the strongest sources used, any weak or labelled ones, and what could not be confirmed.
+- In a policy memo, put the source check in the reply, not in the document. In a simulation, check only the real background, not the fictional events.
 ## 2. Fact, assessment, opinion
 
 Keep these visibly apart:

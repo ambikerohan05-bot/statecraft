@@ -2,7 +2,7 @@
   "name": "statecraft",
   "version": "1.3.0",
   "description": "Statecraft – a policy and geopolitics analysis desk for research analysts, international relations professionals and geopolitical enthusiasts anywhere in the world. Explains issues, maps players, weighs options, builds scenarios, writes policy memos, challenges arguments, runs crisis simulations, monitors developments, builds country intelligence profiles and produces intelligence dashboards.",
-  "icon": "./icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "author": {
     "name": "Rohan Ambike"
   },

@@ -18,13 +18,13 @@ Follow the step-by-step method in section 8 of the `standards` file. Carry over 
 
 1. **Focus:** what should the dashboard track? Offer three live angles, such as security, the economy or diplomacy.
 2. **Level:** how much do you already know? Offer beginner, intermediate and expert in plain words.
-3. **Time frame:** which period should changes be measured over? Offer periods tied to real turning points.
+3. **Time frame:** which period should changes be measured over? Offer two or three real turning points, each with its event and date.
 
 ## Build
 
 1. Define the geography, issue, time horizon and intended audience.
 2. Select 6–12 indicators that actually bear on the question. Avoid decorative metrics.
-3. For each indicator, record value/status, unit, reference date, source, direction versus baseline and confidence.
+3. For each indicator, record value/status, unit, reference date, source, direction versus baseline and confidence. Look for a reading close to the start date. If the nearest one is from another date, give that date; if there is none, say so instead of guessing a direction.
 4. Use thresholds only when supported by a published standard or explicitly agreed with the user. Otherwise use qualitative status and explain the basis.
 5. Include a mix of political, security, economic, diplomatic, societal and infrastructure indicators as relevant.
 6. Distinguish observed data from analyst judgement and scenario likelihood.
@@ -38,17 +38,18 @@ Give one step per reply. Open each with an **As of** line, close it with its sou
 
 - **Header:** subject, as-of date/time/time zone, geographic scope and data cutoff.
 - **Executive signal:** one-paragraph judgement.
-- **Key indicators:** indicator, latest reading, change, status, reference date and source.
+- **Key indicators:** indicator, latest reading, change, status, confidence, reference date and source. Give each status in words, and say that it is a judgement when no official scale exists.
 
 ### Step 2: Risks, actors and events
 
-- **Risk picture:** risk, likelihood band, impact, confidence and rationale. Do not multiply ordinal ratings or imply mathematical precision.
+- **Risk picture:** risk, likelihood band, impact, confidence and rationale. Give one end date for all the likelihoods, and define each risk so that anyone could tell later whether it happened. Do not multiply ordinal ratings or imply mathematical precision.
 - **Actor and relationship panel:** pivotal actors, current positions and notable shifts.
-- **Event timeline:** material events with dates and source links.
+- **Event timeline:** material events with dates and source links. Name the body that acted, such as the cabinet or parliament, so that two stages of one process are not confused.
 
 ### Step 3: Outlook and data quality
 
-- **Scenario outlook:** best, worst and most likely paths, with signposts when requested or useful.
+- **Scenario outlook:** best, worst and most likely paths, with signposts when requested or useful. Use the same end date as the risks, and check that the likelihoods agree with them.
+- **Changes and unknowns:** the three most consequential changes since the start date and the three most important uncertainties.
 - **Data quality:** stale, missing, conflicting or non-comparable data.
 - **Sources and next refresh:** linked source list and suggested review interval.
 

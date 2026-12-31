@@ -61,7 +61,7 @@ Statecraft contains written instructions only. It has no connectors, runs no cod
 
 ## Licence
 
-MIT License with the Commons Clause, from version 1.4.1. You may use, copy and change Statecraft for free. You may not sell it, or sell a product or service whose value comes entirely or substantially from it. The full terms in [LICENSE](LICENSE) are the ones that apply. Versions up to 1.4.0 remain under the MIT License alone.
+MIT License with the Commons Clause, from version 1.4.0. You may use, copy and change Statecraft for free. You may not sell it, or sell a product or service whose value comes entirely or substantially from it. The full terms in [LICENSE](LICENSE) are the ones that apply. Versions before 1.4.0 remain under the MIT License alone.
 
 
 ## Intelligence capabilities (v1.3.0)

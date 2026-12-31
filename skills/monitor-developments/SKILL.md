@@ -6,7 +6,7 @@ argument-hint: "[issue or watchlist] [time window]"
 
 # Monitor geopolitical developments
 
-Read `references/standards.md` and `references/external-data-sources.md` before starting.
+Read the `standards` and `external-data-sources` files in the `references` folder before starting.
 
 ## Purpose and operating boundary
 

@@ -1,6 +1,6 @@
 # External data sources and integration guide
 
-Last reviewed: 30 December 2026. Verify endpoints, access conditions and dataset vintages before use.
+Last reviewed: 30 December 2026. Verify addresses, access conditions and dataset vintages before use.
 
 Statecraft is a skills-and-instructions plugin. This guide identifies external sources that can be consulted through available web search or host-provided connectors. It does not itself create API credentials, execute background jobs, subscribe to feeds or establish authenticated integrations. Use a connector only when the host explicitly exposes it and the user has authorised access.
 
@@ -23,16 +23,16 @@ Prefer the primary source for the specific fact being checked. Use independent r
 
 ## API and machine-readable data
 
-Where direct access is available, use documented public endpoints and respect rate limits and terms:
+Where direct access is available, use the documented public service and respect its rate limits and terms. Find the current address through the provider's own official site, and check that the site is genuine:
 
-- World Bank Indicators API: `https://api.worldbank.org/v2/`
-- IMF Data: `https://www.imf.org/en/Data`
-- UN Comtrade: `https://comtradeapi.un.org/` (access and rate limits may apply)
-- US EIA Open Data: `https://www.eia.gov/opendata/` (API key may be required)
-- ReliefWeb API: `https://api.reliefweb.int/v1/`
-- GDELT DOC API: `https://api.gdeltproject.org/api/v2/doc/doc` (discovery and media monitoring, not ground truth)
+- World Bank Indicators API
+- IMF Data
+- UN Comtrade API (access and rate limits may apply)
+- US EIA Open Data (an API key may be required)
+- ReliefWeb API, run by UN OCHA
+- GDELT DOC API (discovery and media monitoring, not ground truth)
 
-Do not imply that these endpoints have been queried unless the current host/tool actually accessed them. Do not invent API results, credentials or integration status. When a source requires registration, a paid subscription or an API key, state that requirement and continue with accessible sources where possible.
+Do not imply that these services have been queried unless the current host/tool actually accessed them. Do not invent API results, credentials or integration status. When a source requires registration, a paid subscription or an API key, state that requirement and continue with accessible sources where possible.
 
 ## Triangulation protocol
 
@@ -41,7 +41,7 @@ Do not imply that these endpoints have been queried unless the current host/tool
 3. Cross-check major claims with an independent source.
 4. For contested events, seek accounts from relevant parties and a credible outside source.
 5. Check methodology, geographic coverage, revisions and known reporting gaps.
-6. Cite the source at the point of use and retain the original URL.
+6. Cite the source at the point of use and keep a link to the original.
 7. Mark unverified, stale or conflicting information explicitly.
 
 ## Integration register

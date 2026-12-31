@@ -6,7 +6,7 @@ argument-hint: "[country] [purpose or comparison]"
 
 # Country intelligence profile
 
-Read `references/standards.md` and `references/external-data-sources.md` before starting.
+Read the `standards` and `external-data-sources` files in the `references` folder before starting.
 
 ## Scope
 

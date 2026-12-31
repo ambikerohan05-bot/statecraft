@@ -8,7 +8,15 @@ argument-hint: "[decision] [decision-maker]"
 
 Read `references/standards.md` before starting, and follow it.
 
-## Steps
+## Questions at the start
+
+Follow the step-by-step method in section 8 of the `standards` file. Carry over the focus, level and time frame from earlier work in the conversation, say so in one line, and ask only what is new. Otherwise ask these one at a time, with "Just go ahead" last each time.
+
+1. **Focus:** whose decision is it? Offer real decision-makers with the authority to act. If the decision-maker is an armed or listed group, analyse its political choices from outside, never as advice to it, and count the effect on civilians.
+2. **Level:** how much do you already know? Offer beginner, intermediate and expert in plain words.
+3. **Time frame:** by when must it show results? Offer periods tied to known dates.
+
+## Method
 
 1. Frame the decision: who decides, what they want to achieve, by when, and within what constraints. If no decision-maker is named, choose the most plausible one and say so.
 2. Generate three to five options that are truly different and that this decision-maker has the authority to take. Always include continuing the current policy. Do not add absurd options to flatter a favourite.
@@ -26,13 +34,23 @@ Read `references/standards.md` before starting, and follow it.
 
 Add one issue-specific criterion if it would affect the choice.
 
-## Output
+## Steps
+
+Give one step per reply. Open each with an **As of** line, close it with its sources, then give the "What next?" choices and wait.
+
+### Step 1: The decision and the options
 
 1. **The decision:** one or two sentences.
 2. **The options:** what each involves in practice, in two or three sentences.
-3. **Comparison table:** options as rows, criteria as columns. Use Low / Medium / High with a short reason, not bare scores. Do not add up scores unless the user supplies weights.
-4. **The central trade-off:** what the choice really turns on.
-5. **What the evidence favours:** a conditional judgement, for example "If speed matters most, option B; if reversibility matters most, option A." When the user asks for one recommendation, give it with its main weakness. On contested value questions, leave the choice of values to the user.
-6. **What would change this view**
-7. **First steps** for the leading option or options.
-8. **Sources**
+
+### Step 2: How they compare
+
+1. **Comparison table:** options as rows, criteria as columns. Use Low / Medium / High with a short reason, not bare scores. Do not add up scores unless the user supplies weights.
+2. **Precedent:** what happened where something similar was tried, and how that case differs.
+
+### Step 3: What the choice turns on
+
+1. **The central trade-off:** what the choice really turns on.
+2. **What the evidence favours:** a conditional judgement, for example "If speed matters most, option B; if reversibility matters most, option A." When the user asks for one recommendation, give it with its main weakness. On contested value questions, leave the choice of values to the user.
+3. **What would change this view**
+4. **First steps** for the leading option or options.

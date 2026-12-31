@@ -10,7 +10,15 @@ Read `references/standards.md` before starting, and follow it.
 
 ## Set up
 
-Let the user choose the crisis, role and length. Fill any gap with a sensible default and begin: three rounds, a cabinet-level role, a plausible near-future crisis. Offer invented countries if the user prefers.
+Ask these one at a time, with "Just go ahead" last each time. Skip any that is already answered. They replace the three questions in section 8 of the `standards` file.
+
+1. **Crisis:** which situation? Offer two plausible near-future crises from current news, and one with invented countries.
+2. **Role:** who do you want to be? Offer three offices that face different choices in this crisis.
+3. **Length:** how long should it run? Offer two, three or five rounds.
+
+If the user describes a crisis or role of their own, use it, and say in one line how you read it. If the role matches their real job, keep the character fictional and leave their name and real work out.
+
+"Just go ahead" fills the gaps with three rounds, a cabinet-level role and a plausible near-future crisis. Say so in one line, then begin.
 
 - Label the exercise as fictional at the start. Base the opening on a researched, real background, and make clear where fiction begins.
 - Refer to office-holders by office ("the Foreign Minister of X"). Do not use real leaders as characters or invent quotations for them.
@@ -18,14 +26,16 @@ Let the user choose the crisis, role and length. Fill any gap with a sensible de
 
 ## Opening brief
 
-Keep it under 250 words: the situation, the user's role and powers, their objectives, what is known, what is uncertain, and the first decision with its deadline.
+Keep it under 250 words: the situation, the user's role and powers, their objectives, what is known, what is uncertain, and the first decision with its deadline. Round 1 may follow in the same reply, so that the user has something to decide.
 
 ## Each round
 
+The rounds are the steps. Do not add the "What next?" choices between them, because the user's decision moves the exercise on.
+
 1. Present new developments, including at least one ambiguous or conflicting report.
 2. Give short advice from two or three advisers who disagree for good reasons.
-3. Offer three possible decisions, and invite the user to write their own.
-4. **Stop and wait for the user's decision. Never decide for them.**
+3. Offer three possible decisions, and a fourth choice, "Tell me what you decide", for the user to write their own. For a beginner, add one plain line on what each decision puts at risk.
+4. **Stop and wait for the user's decision. Never decide for them,** and do not mark any choice as recommended. If the app requires a mark, put it on "Tell me what you decide" and say that it is not advice.
 5. Resolve it. Other actors respond according to their interests, information and limits. Good decisions can turn out badly, and poor ones can be lucky.
 6. Show a brief status line: tension, domestic support, international support, resources. Use words such as low, rising or strained, and explain each change.
 
@@ -43,7 +53,7 @@ After the last round, leave the fiction and cover:
 6. **Real-world parallels:** one or two sourced cases, and where the comparison breaks down.
 7. **Two questions to think about**
 
-Offer a replay from one turning point.
+Then ask "What next?" and offer: replay from one turning point, PDF of the exercise, the most useful other Statecraft skill, or stop. Label the PDF as a fictional exercise on every page.
 
 ## Group use
 

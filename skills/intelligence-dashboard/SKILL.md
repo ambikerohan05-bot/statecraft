@@ -12,6 +12,14 @@ Read the `standards` and `external-data-sources` files in the `references` folde
 
 Create a dated dashboard snapshot in the response using clear tables, compact status labels and, where supported, simple charts. It is a generated snapshot, not a continuously updating or permanently stored dashboard. Never imply that a chart is connected to a live feed. State the data cutoff and refresh limitations.
 
+## Questions at the start
+
+Follow the step-by-step method in section 8 of the `standards` file. Carry over the focus, level and time frame from earlier work in the conversation, say so in one line, and ask only what is new. Otherwise ask these one at a time, with "Just go ahead" last each time.
+
+1. **Focus:** what should the dashboard track? Offer three live angles, such as security, the economy or diplomacy.
+2. **Level:** how much do you already know? Offer beginner, intermediate and expert in plain words.
+3. **Time frame:** which period should changes be measured over? Offer periods tied to real turning points.
+
 ## Build
 
 1. Define the geography, issue, time horizon and intended audience.
@@ -22,16 +30,28 @@ Create a dated dashboard snapshot in the response using clear tables, compact st
 6. Distinguish observed data from analyst judgement and scenario likelihood.
 7. Highlight the three most consequential changes and the three most important uncertainties.
 
-## Output layout
+## Steps
+
+Give one step per reply. Open each with an **As of** line, close it with its sources, then give the "What next?" choices and wait.
+
+### Step 1: The picture now
 
 - **Header:** subject, as-of date/time/time zone, geographic scope and data cutoff.
 - **Executive signal:** one-paragraph judgement.
 - **Key indicators:** indicator, latest reading, change, status, reference date and source.
+
+### Step 2: Risks, actors and events
+
 - **Risk picture:** risk, likelihood band, impact, confidence and rationale. Do not multiply ordinal ratings or imply mathematical precision.
 - **Actor and relationship panel:** pivotal actors, current positions and notable shifts.
 - **Event timeline:** material events with dates and source links.
+
+### Step 3: Outlook and data quality
+
 - **Scenario outlook:** best, worst and most likely paths, with signposts when requested or useful.
 - **Data quality:** stale, missing, conflicting or non-comparable data.
 - **Sources and next refresh:** linked source list and suggested review interval.
+
+If the user wants the whole dashboard on one page, give all three steps together. "PDF of everything" also does this.
 
 Use a chart only when it improves comparison or shows a meaningful time series. Do not plot incompatible series on one axis. If no reliable time series exists, use a table rather than inventing one.

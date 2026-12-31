@@ -10,11 +10,19 @@ Read `references/standards.md` before starting, and follow it.
 
 ## If no topic is given
 
-First check whether the conversation already points to an issue, and use that. Otherwise look up the news and suggest two or three live disputes, each from a different region, with one line on why it is current. Ask the user to pick one or name their own, then stop. Never suggest topics from memory alone, because they may be out of date.
+First check whether the conversation already points to an issue, and use that. Otherwise look up the news and suggest two or three live disputes, each from a different region, with one line on why it is current. Ask the user to pick one or name their own, then stop and wait. This does not count as one of the three questions. Never suggest topics from memory alone, because they may be out of date.
 
-## Choose the level
+## Questions at the start
 
-Use the level the user names. Otherwise infer it from their wording, default to intermediate, and mention in one line that the level can be changed.
+Follow the step-by-step method in section 8 of the `standards` file. Take a quick look at the latest news on the issue first, then ask these one at a time, with "Just go ahead" last each time.
+
+1. **Focus:** what should it focus on? Offer three live angles, such as why the issue is stuck, who is involved, or what could happen next.
+2. **Level:** how much do you already know? Offer "New to it" (beginner), "I follow the news" (intermediate) and "I know the basics well" (expert).
+3. **Time frame:** which period should it cover? Offer periods that begin or end at real turning points or known dates.
+
+An answer decides what gets the most room. It never removes a side's position or a main dispute. "Just go ahead" means a balanced treatment, at the level the user's wording suggests, or intermediate if it suggests none. Say so in one line.
+
+## Levels
 
 | Level | Assume | Emphasise | Length |
 |---|---|---|---|
@@ -22,30 +30,35 @@ Use the level the user names. Otherwise infer it from their wording, default to 
 | Intermediate | Follows the news | Causes, interests, turning points, competing readings | 600–900 words |
 | Expert | Knows the basics | Contested evidence, legal and institutional detail, gaps in the debate, recent shifts | 900–1,300 words |
 
-Lengths exclude the dispute table and the sources. Change the depth between levels, not only the vocabulary. Never sound condescending at beginner level, and do not repeat basic history at expert level.
+Lengths are for all three steps together, and exclude the dispute table and the sources. Change the depth between levels, not only the vocabulary. Never sound condescending at beginner level, and do not repeat basic history at expert level.
 
 ## Steps
 
-1. Define the issue in one sentence. If it is very broad ("the Middle East"), pick the most useful angle, say which, and proceed.
-2. Research the latest position and the main turning points.
-3. Identify what the parties actually disagree about. Label each dispute as fact, law, interests or values, because each is settled differently. Split a dispute that mixes types into separate points.
-4. Rate the evidence behind each side's position, using the scale below.
-5. Write the explainer.
+Give one step per reply. End each with the "What next?" choices from section 8 of the `standards` file, and wait.
 
-## Output
+Before step 1, define the issue in one sentence. If it is very broad ("the Middle East"), make the first question about which part to cover. Research the latest position and the main turning points.
 
-Open with an **As of** line giving the date of the latest information used. For a breaking or fast-moving story, add the time and time zone.
+Open every step with an **As of** line giving the date of the latest information used. For a breaking or fast-moving story, add the time and time zone. Close every step with the sources used in it.
 
-1. **In brief:** the issue and its current state in two or three sentences.
+### Step 1: Where things stand
+
+1. **In brief:** the issue and its current state in two or three sentences, including the main point in dispute and who holds each side of it.
 2. **Background:** only the events needed to understand today. Use a short timeline if there are four or more key dates.
-3. **Key actors:** who they are and what each wants, in a line apiece. Leave detail to the player map.
-4. **Why it matters:** specific effects, and on whom.
-5. **What is disputed:** the table described below. Always include it, at every level.
-6. **Still unconfirmed:** for a breaking or fast-moving story only, two to five short points. Say who is making each claim and what would confirm it. Leave the section out otherwise.
-7. **What to watch:** two to four dates, decisions or signals.
-8. **Sources**
 
-Add a short section on a country or region when the standards call for a lens.
+### Step 2: Who wants what, and what is disputed
+
+1. **Key actors:** who they are and what each wants, in a line apiece. Leave detail to the player map.
+2. **Why it matters:** specific effects, and on whom.
+3. **What is disputed:** the table described below. Always include it, at every level. Identify what the parties actually disagree about, and label each dispute as fact, law, interests or values, because each is settled differently. Split a dispute that mixes types into separate points.
+
+### Step 3: What to watch
+
+1. **Still unconfirmed:** for a breaking or fast-moving story only, two to five short points. Say who is making each claim and what would confirm it. Leave the section out otherwise.
+2. **What to watch:** two to four dates, decisions or signals.
+
+Add a short section on a country or region, in the step where it fits best, when the standards call for a lens.
+
+"Go deeper" at any step means a closer look at one named point, in under 300 words, followed by the same choices.
 
 ### The dispute table
 
@@ -75,11 +88,12 @@ Apply the scale according to type:
 
 Give a reason with every rating, and test every side by the same standard. Do not even out ratings to look balanced, and do not add them up to name a winner.
 
-## Check before replying
+## Check before each reply
 
-- Is there an "As of" line, and does a fast-moving story list what is still unconfirmed?
-- Does every point of dispute carry a type, and every position an evidence entry with a reason?
-
-- Would each side recognise its own position?
-- Are the current facts dated and sourced?
-- Does the text explain causes, not only list events?
+- Does the reply contain one question or one step, and does it then stop and wait?
+- Are the choices specific to this issue and neutrally worded?
+- Is there an "As of" line, and are the current facts dated and sourced?
+- Would someone who stopped here have a fair picture, with the main dispute named?
+- In step 1, does the text explain causes, not only list events?
+- In step 2, does every point of dispute carry a type, and every position an evidence entry with a reason? Would each side recognise its own position?
+- In step 3, does a fast-moving story list what is still unconfirmed?

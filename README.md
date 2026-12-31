@@ -18,6 +18,9 @@ The skills build on one another. A full run goes: explain, map, options, scenari
 
 ## How it works
 
+- **It asks first.** Most skills begin with three short multiple-choice questions, on focus, level and time frame. "Just go ahead" skips them.
+- **It works step by step.** After each step, choose the next step, go deeper, or write what you need in your own words. Beginners can pick "Help me choose". Type "finish it" to get the rest at once.
+- **It offers a PDF.** Ask for a visual report of the work so far after any step, where Claude can create files.
 - Global by default, with no home country assumed. Name any country, region or organisation to see the issue from there: "from Brazil's point of view", "for ASEAN", "for the African Union".
 - English only.
 - Facts, claims, assessments and opinions are kept apart.

@@ -8,7 +8,15 @@ argument-hint: "[issue]"
 
 Read `references/standards.md` before starting, and follow it.
 
-## Steps
+## Questions at the start
+
+Follow the step-by-step method in section 8 of the `standards` file. Carry over the focus, level and time frame from earlier work in the conversation, say so in one line, and ask only what is new. Otherwise ask these one at a time, with "Just go ahead" last each time.
+
+1. **Focus:** which question should the map answer? Offer the narrow live question and one or two wider ones.
+2. **Level:** how much do you already know? Offer beginner, intermediate and expert in plain words.
+3. **Time frame:** which period matters? Offer periods tied to known dates.
+
+## Method
 
 1. Fix the question and the time frame. A map for "the ceasefire talks this month" differs from one for "the conflict".
 2. Choose actors by their ability to change the outcome. Aim for five to eight. Include internal actors (ministries, armed forces, coalition partners, regulators) where they pull in different directions, and any spoiler who gains from failure.
@@ -29,14 +37,22 @@ Read `references/standards.md` before starting, and follow it.
 
   A declared red line may be a bluff. Say what the evidence suggests.
 
-## Output
+## Steps
+
+Give one step per reply. Open each with an **As of** line, close it with its sources, then give the "What next?" choices and wait.
+
+### Step 1: Who the players are
 
 1. **The picture in brief:** who holds the initiative and what is blocking movement.
 2. **Player table:** actor, main interest, leverage, limits, red line and its class. Keep each cell to a phrase.
-3. **Notes on the pivotal actors:** a short paragraph for each of the two or three who matter most.
-4. **Relationships:** alignments, dependencies, rivalries and splits within an actor.
-5. **Room for agreement:** where interests overlap, and what trade might be possible. If there is no overlap, say so.
-6. **Least certain points:** which entries rest on weak evidence.
-7. **Sources**
+3. **Affected, with little power:** a line on each.
 
-Offer a diagram only when relationships are too tangled for prose.
+### Step 2: What drives them
+
+1. **Notes on the pivotal actors:** a short paragraph for each of the two or three who matter most.
+2. **Relationships:** alignments, dependencies, rivalries and splits within an actor. Offer a diagram only when they are too tangled for prose.
+
+### Step 3: Where they could agree
+
+1. **Room for agreement:** where interests overlap, and what trade might be possible. If there is no overlap, say so.
+2. **Least certain points:** which entries rest on weak evidence.
